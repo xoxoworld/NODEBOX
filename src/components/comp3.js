@@ -24,10 +24,8 @@ function Comp3({ title, list }) {
       <h2>{title}</h2>
       <h3>for 반복문 리스트</h3>
       <ul>{forHTML}</ul>
-      <hr />
       <h3>forEach 반복문 리스트</h3>
       <ul>{forEachHTML}</ul>
-      <hr />
       <h3>map 반복문 리스트</h3>
       <ul>{mapHTML}</ul>
     </div>
