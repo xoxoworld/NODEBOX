@@ -77,7 +77,7 @@ export default function App() {
 
   // handleClick 함수를 생성하여 Hello react 문구 출력
   const handleClick = () => {
-    alert("Hello react");
+    alert("Hello React!");
   };
 
   // selectItem 함수를 생성한다. id값이 들어오면 features 배열에서 id값과 일치하는 원소의 clicked 속성의 값을 true로 변경하여 newFeatures 배열에 할당. setFetues 함수에 newFeatures 반영
@@ -91,7 +91,7 @@ export default function App() {
   // handleSubmit 함수 생성
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert(inputValue);
+    alert(`입력한 값: ${inputValue}`);
   };
 
   return (
@@ -102,15 +102,15 @@ export default function App() {
       <hr />
       {/* Comp2_1 컴포넌트 실행, title, desc 속성에 값 할당 */}
       <Comp2_1
-        title="React의 특징"
-        desc="Virtual DOM을 사용하여 UI 업데이트 속도가 빠르고 컴포넌트 단위 개발이 가능합니다."
+        title="react 1"
+        desc="single page application"
       />
 
       <hr />
       {/* Comp2_2 컴포넌트 실행, title, desc 속성에 값 할당 */}
       <Comp2_2
-        title="SPA의 특징"
-        desc="페이지 이동 시 전체 페이지를 리로드하지 않고, 필요한 데이터만 비동기 수신하여 부분 업데이트합니다."
+        title="react 2"
+        desc="single page application"
       />
 
       <hr />
@@ -143,7 +143,7 @@ export default function App() {
       </form>
       <hr />
       {/* Comp4 컴포넌트 실행, list에 features 할당, selectItem 속성에 selectItem 함수 할당 */}
-      <Comp4 list={features} selectItem={selectItem} />
+      <Comp4 title="map" list={features} selectItem={selectItem} />
     </div>
   );
 }

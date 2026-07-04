@@ -4,7 +4,9 @@ import React from "react";
 export default function Comp1() {
   return (
     <div>
-      <h1>SPA (Single Page Application)</h1>
+      <h2>Comp 1 Title</h2>
+      <p>Comp1 desc</p>
     </div>
   );
 }
+

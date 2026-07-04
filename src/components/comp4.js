@@ -16,8 +16,7 @@ function Comp4({ title, list, selectItem }) {
 
   return (
     <div>
-      {title && <h2>{title}</h2>}
-      <h3>map 목록</h3>
+      {title && <h3>{title}</h3>}
       <ul>{mapHTML}</ul>
     </div>
   );
